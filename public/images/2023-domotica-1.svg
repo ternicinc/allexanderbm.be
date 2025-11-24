@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260">
+  <rect width="400" height="260" rx="24" fill="#111827"/>
+  <rect x="40" y="40" width="320" height="180" rx="18" fill="#1f2937"/>
+  <rect x="70" y="70" width="260" height="60" rx="12" fill="#f97316" opacity="0.8"/>
+  <rect x="70" y="150" width="120" height="40" rx="10" fill="#fff" opacity="0.2"/>
+  <rect x="210" y="150" width="120" height="40" rx="10" fill="#fff" opacity="0.2"/>
+  <circle cx="100" cy="170" r="12" fill="#f97316"/>
+  <circle cx="240" cy="170" r="12" fill="#f97316"/>
+  <text x="80" y="95" font-size="18" fill="#fff" font-family="Arial, sans-serif">KNX scenes</text>
+</svg>
+

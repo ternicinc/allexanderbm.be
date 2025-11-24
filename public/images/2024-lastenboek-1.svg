@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260">
+  <rect width="400" height="260" rx="24" fill="#111827"/>
+  <rect x="40" y="40" width="320" height="180" rx="16" fill="#fff" opacity="0.95"/>
+  <path d="M60 180h280" stroke="#f97316" stroke-width="4" stroke-linecap="round"/>
+  <path d="M80 80l240 0M80 110l240 0M80 140l240 0" stroke="#9ca3af" stroke-width="2"/>
+  <rect x="90" y="85" width="50" height="50" fill="#f97316" opacity="0.2"/>
+  <rect x="260" y="85" width="40" height="80" fill="#111827" opacity="0.1"/>
+  <text x="80" y="210" font-size="18" fill="#111827" font-family="Arial, sans-serif">Lastenboek</text>
+</svg>
+

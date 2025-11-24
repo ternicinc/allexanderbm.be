@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260">
+  <rect width="400" height="260" rx="24" fill="#f4f1ea"/>
+  <rect x="60" y="120" width="280" height="20" fill="#111827" opacity="0.6"/>
+  <rect x="60" y="160" width="280" height="20" fill="#111827" opacity="0.4"/>
+  <path d="M60 120L200 60l140 60" fill="none" stroke="#f97316" stroke-width="6"/>
+  <path d="M60 180L200 120l140 60" fill="none" stroke="#f97316" stroke-width="6"/>
+  <circle cx="200" cy="60" r="10" fill="#f97316"/>
+  <circle cx="200" cy="120" r="10" fill="#f97316"/>
+  <text x="130" y="230" font-size="16" fill="#9ca3af" font-family="Arial, sans-serif">
+    Testopstelling truss
+  </text>
+</svg>
+
